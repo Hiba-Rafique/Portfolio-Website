@@ -36,31 +36,31 @@ export default function Projects() {
   ];
 
   return (
-    <div className="relative flex flex-col w-screen min-h-screen bg-black overflow-hidden lora-font">
+    <div className="relative flex flex-col w-screen min-h-screen bg-black overflow-hidden">
       <StarBackground />
       <Header />
 
       {/* Page one-liner */}
-      <div className="text-center text-white mt-24 mb-10 text-3xl font-bold animate-fadeIn ml-[-20px]">
+      <div className="text-center text-white mt-16 sm:mt-20 md:mt-24 mb-8 sm:mb-10 px-4 text-2xl sm:text-3xl font-bold animate-fadeIn">
         Projects I've worked on
       </div>
 
       {/* Projects Grid */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 px-6 md:px-20 z-10">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 md:gap-8 px-4 sm:px-6 md:px-20 z-10 max-w-7xl mx-auto mb-20">
         {projects.map((project, i) => (
           <a
             key={i}
             href={project.github}
             target="_blank"
             rel="noopener noreferrer"
-            className={`group block px-6 py-6 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl text-white text-center
+            className={`group block px-4 sm:px-6 py-4 sm:py-6 bg-white/10 backdrop-blur-md border border-white/20 rounded-xl sm:rounded-2xl text-white text-center
                         transform transition duration-500 hover:scale-105 hover:shadow-2xl
                         hover:bg-white/20 animate-fadeIn`}
             style={{ animationDelay: `${i * 100}ms` }}
           >
-            <div className="text-xl font-semibold mb-2">{project.name}</div>
-            <div className="text-gray-300 text-sm mb-2">{project.description}</div>
-            <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-gray-300">
+            <div className="text-lg sm:text-xl font-semibold mb-2">{project.name}</div>
+            <div className="text-gray-300 text-sm sm:text-base mb-2">{project.description}</div>
+            <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-gray-300 text-sm">
               GitHub →
             </div>
           </a>
